@@ -1,0 +1,60 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    width:350px;
+    background-color: rgb(146, 145, 147);
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+    position: relative;
+}
+
+.card::before{
+    content: "NEW";
+
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    background: black;
+    color: white;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    z-index: 1;
+}
+
+.card::after{
+    content: "⭐";
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    font-size: 24px;
+
+    z-index: 1;
+}
+
+.card img{
+    width: 100%;
+    display: block;
+    filter: grayscale(100%) brightness(80%);
+
+    transition: 0.4s;
+}
+
+.card img:hover{
+    filter: grayscale(0%);
+}

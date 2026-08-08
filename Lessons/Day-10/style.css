@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+h1{
+    color: royalblue;
+    font-size: 50px;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+h1::before{
+    content:"⭐";
+    color: gold;
+    font-size: 60px;
+    margin-right: 15px;
+}
+h1::after{
+    content:"🔥";
+    font-size: 40px;
+    margin-left: 15px;
+    
+}
+img{
+    filter:brightness(80%);
+    filter: grayscale(100%);
+}
+
+img:hover{
+    filter: grayscale(0%);
+}

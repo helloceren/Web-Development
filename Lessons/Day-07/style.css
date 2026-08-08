@@ -1,0 +1,33 @@
+body{
+    font-family: Arial;
+}
+
+.container{
+    display:flex;
+    gap:15px;
+    flex-wrap: nowrap;
+    border:2px solid black;
+    padding:20px;
+    height: 300px;
+}
+
+.box{
+    width:120px;
+    height:80px;
+    background:steelblue;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.grow{
+    flex-grow: 1;
+}
+.shrink{
+    flex-shrink: 0;
+}
+
+.special{
+    align-self: flex-end;
+}
